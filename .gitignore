@@ -1,0 +1,22 @@
+# Ignorar directorio de compilación y empaquetado de Maven
+/target/
+
+# Logs
+*.log
+
+# Dependencias de Maven
+/target/
+/target-eclipse/
+
+# Archivos del IDE (si usas VS Code/IntelliJ)
+.idea/
+.vscode/
+*.iml
+
+# Archivos específicos de Spring Boot
+!**/src/main/resources/**
+!**/src/main/test/**
+
+# Propiedades sensibles (si las tienes)
+# Si tu application.properties contiene contraseñas reales, considera ignorarlo:
+# application.properties
